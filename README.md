@@ -4,7 +4,7 @@
 
 NeoForge 1.21.1 的独立实现。前作是 [Mana Jade for Forge 1.20.x](https://github.com/AquentisAXY/Mana-Jade)（作者 AquentisAXY，同样是 CC BY-NC-SA 4.0），本项目没有包含它的任何代码或素材。
 
-![preview](docs/preview.png)
+
 
 > 非官方附属插件。Botania 由 Vazkii 制作，Jade 由 Snownee 制作，本项目与二者无隶属关系。
 
