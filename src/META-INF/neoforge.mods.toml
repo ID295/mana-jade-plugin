@@ -1,38 +1,40 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-license = "All Rights Reserved"
+license = "CC-BY-NC-SA-4.0"
 
 [[mods]]
-modId = "mana_jade"
-version = "1.0.0"
-displayName = "Botania 魔力 Jade 提示"
+modId = "manajade_neoforge"
+version = "1.1.1"
+displayName = "Mana Jade (1.21.1 NeoForge)"
 authors = "twinrails"
 description = '''
 在 Jade / 方块提示框里显示植物魔法魔力池的当前魔力、容量和百分比进度条。
+NeoForge 1.21.1 独立实现；前作：Mana Jade for Forge 1.20.x by AquentisAXY（CC BY-NC-SA 4.0）。
+只调用 Botania 的公开 API（vazkii.botania.api.mana），不包含 Botania 或 Jade 的任何代码与素材。
 '''
 
-[[dependencies.mana_jade]]
+[[dependencies.manajade_neoforge]]
 modId = "neoforge"
 type = "required"
 versionRange = "[21.1.0,)"
 ordering = "NONE"
 side = "CLIENT"
 
-[[dependencies.mana_jade]]
+[[dependencies.manajade_neoforge]]
 modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,1.22)"
 ordering = "NONE"
 side = "CLIENT"
 
-[[dependencies.mana_jade]]
+[[dependencies.manajade_neoforge]]
 modId = "jade"
 type = "required"
 versionRange = "[15.0.0,)"
 ordering = "NONE"
 side = "CLIENT"
 
-[[dependencies.mana_jade]]
+[[dependencies.manajade_neoforge]]
 modId = "botania"
 type = "required"
 versionRange = "[440,)"
