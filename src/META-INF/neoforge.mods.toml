@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "mana_jade"
+version = "1.0.0"
+displayName = "Botania 魔力 Jade 提示"
+authors = "twinrails"
+description = '''
+在 Jade / 方块提示框里显示植物魔法魔力池的当前魔力、容量和百分比进度条。
+'''
+
+[[dependencies.mana_jade]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mana_jade]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mana_jade]]
+modId = "jade"
+type = "required"
+versionRange = "[15.0.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mana_jade]]
+modId = "botania"
+type = "required"
+versionRange = "[440,)"
+ordering = "NONE"
+side = "CLIENT"

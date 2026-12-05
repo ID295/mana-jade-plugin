@@ -1,0 +1,1 @@
+把游戏内 Jade 提示框截图保存为 preview.png 放在这里，README 会引用它。
