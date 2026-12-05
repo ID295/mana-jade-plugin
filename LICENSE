@@ -1,4 +1,4 @@
-Mana Jade
+Mana Jade (1.21.1 NeoForge)
 Copyright (c) 2026 twinrails
 
 This work is licensed under the Creative Commons
@@ -22,6 +22,14 @@ measures that legally restrict others from doing anything the license permits.
 
 Full legal text:
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Prior art
+---------
+This project is an independent NeoForge 1.21.1 implementation of the same
+idea as "Mana Jade" for Forge 1.20.x by AquentisAXY, which is also released
+under CC BY-NC-SA 4.0:
+https://github.com/AquentisAXY/Mana-Jade
+No code or assets from that project are included here.
 
 Third-party notices
 -------------------
